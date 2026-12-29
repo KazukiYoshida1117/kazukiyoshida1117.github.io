@@ -1,0 +1,1 @@
+var e={now:()=>Date.now()};export{e as t};

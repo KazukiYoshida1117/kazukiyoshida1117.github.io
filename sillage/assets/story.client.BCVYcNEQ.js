@@ -1,0 +1,1 @@
+import{t}from"./clock.BFjS3EGn.js";import{t as e}from"./gallery.BpF2gfTm.js";var n=t=>[3,3,0,0,0,1,1,1,2,2,2,3][new Date(t+324e5).getUTCMonth()],r=r=>e(r.querySelector(`[data-seasons]`),n(t.now()));export{r as init};

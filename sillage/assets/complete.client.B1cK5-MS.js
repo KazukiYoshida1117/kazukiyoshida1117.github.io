@@ -1,0 +1,4 @@
+import{t}from"./client.Cqywz06-.js";import{_ as e,c,d,f,g as a,m as o,s}from"./estimator.Bw8NJwd_.js";import{t as n}from"./images.BC6bzAyA.js";import{s as l}from"./reserve-form.CZV8UsP6.js";var u=(u,r)=>{if(!s.get().completed){t(c(`reserve`,r),{history:`replace`});return}let i=t=>f(`reserve/complete`,t,r);u.innerHTML=`<div class="p-done"><div class="p-done-photo">${n(`RES-05`,r,{priority:!0,alt:``})}</div>
+<div class="wrap p-done-text"><h1>${o(`reserve/complete`,r).replace(`体験が`,`体験が<wbr>`)}</h1><p>${i(`result`)}</p>
+${l({s:s.get(),lang:r},`<div class="p-sum"><dt>${a.total[r]}</dt><dd>${e(d.sum(s.get()),r)}</dd></div>`)}
+<div class="p-actions"><button type="button" class="cta" data-again>${i(`reset`)}</button><a class="cta alt" href="${c(``,r)}">${i(`home`)}</a></div></div></div>`,u.querySelector(`[data-again]`).addEventListener(`click`,()=>{s.reset(),t(c(`reserve`,r))})};export{u as init};

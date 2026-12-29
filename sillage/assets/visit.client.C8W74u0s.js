@@ -1,0 +1,1 @@
+import{t}from"./Layout.astro_astro_type_script_index_0_lang.26kWHXCx.js";var e=e=>{let n=new AbortController;return e.querySelectorAll(`details`).forEach(e=>e.addEventListener(`toggle`,()=>{e.open&&t(e.querySelector(`p`),180,4)},{signal:n.signal})),()=>n.abort()};export{e as init};
